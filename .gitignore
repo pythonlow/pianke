@@ -1,0 +1,12 @@
+# 构建结果，每次都会重新生成
+dist/
+
+# 本地预览 / 截图
+.preview/
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+node_modules/

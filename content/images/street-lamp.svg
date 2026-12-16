@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="title desc">
+  <title id="title">路灯下回家的人</title>
+  <desc id="desc">深蓝色的傍晚，一盏路灯在街角亮起暖黄的光，大人牵着孩子，沿着湿润的路慢慢走回家。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18252d"/>
+      <stop offset="0.6" stop-color="#2d3f47"/>
+      <stop offset="1" stop-color="#495b5f"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#243237"/>
+      <stop offset="1" stop-color="#10181b"/>
+    </linearGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5cc8e"/>
+      <stop offset="1" stop-color="#d88f52"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe3ac" stop-opacity="0.95"/>
+      <stop offset="0.34" stop-color="#f3b36c" stop-opacity="0.46"/>
+      <stop offset="0.7" stop-color="#e99d57" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#e99d57" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7e8d1"/>
+      <stop offset="1" stop-color="#d7b98f"/>
+    </linearGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="blurSmall" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.84" numOctaves="2" seed="27" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0" result="gray"/>
+      <feComponentTransfer in="gray" result="grain">
+        <feFuncA type="linear" slope="0.21"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <ellipse cx="760" cy="680" rx="560" ry="180" fill="#d88f5e" opacity="0.2" filter="url(#blur)"/>
+
+  <!-- 月亮与云 -->
+  <circle cx="318" cy="148" r="46" fill="url(#moon)" opacity="0.85"/>
+  <circle cx="318" cy="148" r="70" fill="#efd6ad" opacity="0.12" filter="url(#blurSmall)"/>
+  <g fill="#7c9198" opacity="0.16">
+    <ellipse cx="500" cy="190" rx="190" ry="20"/>
+    <ellipse cx="1180" cy="130" rx="230" ry="26"/>
+    <ellipse cx="880" cy="232" rx="150" ry="15"/>
+  </g>
+  <g fill="#f2e6d0" opacity="0.55">
+    <circle cx="142" cy="88" r="2.4"/>
+    <circle cx="604" cy="78" r="2"/>
+    <circle cx="816" cy="142" r="2.6"/>
+    <circle cx="1378" cy="86" r="2"/>
+    <circle cx="1470" cy="192" r="2.4"/>
+  </g>
+
+  <!-- 远处的屋顶 -->
+  <g fill="#1c2b33">
+    <path d="M420 700 L420 612 L470 572 L520 612 L520 700 Z"/>
+    <path d="M520 700 L520 642 L590 596 L656 642 L656 700 Z"/>
+    <path d="M656 700 L656 654 L730 610 L806 654 L806 700 Z"/>
+    <path d="M806 700 L806 666 L876 626 L948 666 L948 700 Z"/>
+    <path d="M948 700 L948 648 L1012 608 L1080 648 L1080 700 Z"/>
+    <path d="M1080 700 L1080 606 L1150 566 L1220 606 L1220 700 Z"/>
+  </g>
+  <g fill="#eab270" opacity="0.75">
+    <rect x="564" y="642" width="14" height="20"/>
+    <rect x="700" y="656" width="14" height="18"/>
+    <rect x="848" y="664" width="14" height="18"/>
+    <rect x="1116" y="626" width="16" height="22"/>
+  </g>
+
+  <!-- 左侧房子 -->
+  <path d="M0 236 L430 236 L466 276 L466 700 L0 700 Z" fill="#233239"/>
+  <path d="M0 236 L430 236 L466 276 L0 276 Z" fill="#17242a"/>
+  <path d="M0 276 L466 276 L466 294 L0 294 Z" fill="#101b20" opacity="0.5"/>
+  <g fill="#eeb773">
+    <rect x="64" y="344" width="92" height="132" rx="2"/>
+    <rect x="262" y="344" width="92" height="132" rx="2"/>
+    <rect x="62" y="536" width="252" height="130" rx="3"/>
+  </g>
+  <g fill="#1c2a30">
+    <rect x="186" y="344" width="52" height="132" rx="2"/>
+    <path d="M0 470 L466 470 L466 482 L0 482 Z"/>
+  </g>
+  <g fill="none" stroke="#162227" stroke-width="8">
+    <rect x="64" y="344" width="92" height="132" rx="2"/>
+    <rect x="262" y="344" width="92" height="132" rx="2"/>
+    <rect x="186" y="344" width="52" height="132" rx="2"/>
+    <rect x="62" y="536" width="252" height="130" rx="3"/>
+    <path d="M110 344 v132 M64 410 h92"/>
+    <path d="M308 344 v132 M262 410 h92"/>
+    <path d="M212 344 v132 M186 410 h52"/>
+    <path d="M62 600 h252 M146 536 v130 M230 536 v130"/>
+  </g>
+  <path d="M36 522 L332 522 L350 552 L18 552 Z" fill="#7e382a"/>
+  <path d="M72 522 L90 552 M112 522 L130 552 M152 522 L170 552 M192 522 L210 552 M232 522 L250 552 M272 522 L290 552 M312 522 L330 552" fill="none" stroke="#d9b28d" stroke-width="11" opacity="0.5"/>
+  <g fill="#ffdfa6" opacity="0.28" filter="url(#blurSmall)">
+    <rect x="48" y="524" width="280" height="164"/>
+    <rect x="50" y="332" width="120" height="160"/>
+    <rect x="248" y="332" width="120" height="160"/>
+  </g>
+
+  <!-- 右侧房子 -->
+  <path d="M1600 190 L1310 190 L1276 232 L1276 720 L1600 720 Z" fill="#1f2f36"/>
+  <path d="M1600 190 L1310 190 L1276 232 L1600 232 Z" fill="#152228"/>
+  <g fill="#1b2a30">
+    <rect x="1350" y="328" width="82" height="132" rx="2"/>
+    <rect x="1500" y="328" width="82" height="132" rx="2"/>
+    <rect x="1396" y="548" width="152" height="118" rx="2"/>
+  </g>
+  <g fill="#eab270">
+    <rect x="1350" y="328" width="82" height="132" rx="2"/>
+    <rect x="1464" y="540" width="96" height="126" rx="2"/>
+  </g>
+  <g fill="none" stroke="#17252b" stroke-width="8">
+    <rect x="1350" y="328" width="82" height="132" rx="2"/>
+    <rect x="1500" y="328" width="82" height="132" rx="2"/>
+    <rect x="1396" y="548" width="152" height="118" rx="2"/>
+    <path d="M1391 328 v132 M1350 394 h82"/>
+    <path d="M1541 328 v132 M1500 394 h82"/>
+    <path d="M1396 606 h152 M1472 548 v118"/>
+  </g>
+
+  <!-- 路灯光晕 -->
+  <circle cx="1040" cy="330" r="310" fill="url(#lampGlow)"/>
+  <circle cx="1040" cy="330" r="124" fill="#ffd995" opacity="0.25" filter="url(#blurSmall)"/>
+
+  <!-- 湿润的路 -->
+  <rect y="700" width="1600" height="300" fill="url(#road)"/>
+  <path d="M0 700 H1600 V712 H0 Z" fill="#68787b" opacity="0.22"/>
+  <g filter="url(#blurSmall)">
+    <ellipse cx="1040" cy="886" rx="200" ry="44" fill="#f3b56d" opacity="0.34"/>
+    <rect x="1040" y="716" width="120" height="284" fill="#f0b26b" opacity="0.2"/>
+    <rect x="62" y="758" width="252" height="240" fill="#e8a05b" opacity="0.18"/>
+    <rect x="1350" y="748" width="180" height="250" fill="#e9a45d" opacity="0.15"/>
+    <ellipse cx="600" cy="818" rx="220" ry="34" fill="#8ca4a6" opacity="0.14"/>
+    <ellipse cx="1000" cy="938" rx="260" ry="24" fill="#c9d9d7" opacity="0.12"/>
+  </g>
+  <g fill="none" stroke="#d0dddd" stroke-width="2" opacity="0.12">
+    <path d="M0 762 H1600"/>
+    <path d="M80 834 Q 500 812 980 832 Q 1300 848 1590 830"/>
+    <path d="M280 926 Q 720 892 1200 918"/>
+  </g>
+  <g fill="#a9c0c2" opacity="0.16">
+    <ellipse cx="360" cy="872" rx="150" ry="10"/>
+    <ellipse cx="720" cy="908" rx="110" ry="7"/>
+    <ellipse cx="1370" cy="878" rx="170" ry="10"/>
+  </g>
+
+  <!-- 路灯 -->
+  <g>
+    <rect x="1034" y="332" width="12" height="570" rx="4" fill="#152023"/>
+    <rect x="1004" y="886" width="72" height="20" rx="6" fill="#152023"/>
+    <rect x="1026" y="866" width="28" height="24" rx="4" fill="#152023"/>
+    <path d="M968 274 L1112 274 L1082 198 L998 198 Z" fill="#111b1e"/>
+    <rect x="1026" y="176" width="28" height="24" rx="7" fill="#111b1e"/>
+    <path d="M982 274 L1098 274 L1078 334 L1002 334 Z" fill="#ffdfa0"/>
+    <path d="M1006 286 L1074 286 L1066 320 L1014 320 Z" fill="#fff0c7" opacity="0.9"/>
+    <path d="M982 274 L1098 274 L1078 334 L1002 334 Z" fill="none" stroke="#111b1e" stroke-width="7"/>
+    <path d="M1040 274 V334" fill="none" stroke="#111b1e" stroke-width="6"/>
+    <path d="M968 274 H1112" fill="none" stroke="#111b1e" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <!-- 牵着手走回家的大人和孩子 -->
+  <g fill="#121b1e">
+    <ellipse cx="700" cy="912" rx="60" ry="11" opacity="0.5"/>
+    <ellipse cx="866" cy="912" rx="42" ry="8" opacity="0.45"/>
+    <circle cx="700" cy="744" r="19"/>
+    <path d="M676 768 Q700 752 724 768 L735 846 L665 846 Z"/>
+    <path d="M682 846 L680 910 M718 846 L724 910" fill="none" stroke="#121b1e" stroke-width="14" stroke-linecap="round"/>
+    <path d="M728 784 Q 790 790 836 848" fill="none" stroke="#121b1e" stroke-width="11" stroke-linecap="round"/>
+    <path d="M668 786 Q 646 816 640 852" fill="none" stroke="#121b1e" stroke-width="11" stroke-linecap="round"/>
+
+    <circle cx="858" cy="806" r="16"/>
+    <path d="M840 828 Q858 816 876 828 L882 864 L834 864 Z"/>
+    <path d="M842 864 L840 910 M874 864 L878 910" fill="none" stroke="#121b1e" stroke-width="11" stroke-linecap="round"/>
+    <rect x="630" y="850" width="24" height="36" rx="3" fill="#5f4030"/>
+  </g>
+  <path d="M700 738 Q 700 716 722 716" fill="none" stroke="#f0b26b" stroke-width="3" opacity="0.35"/>
+
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.5" style="mix-blend-mode:multiply"/>
+</svg>

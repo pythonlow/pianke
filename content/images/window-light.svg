@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="title desc">
+  <title id="title">清晨的窗边</title>
+  <desc id="desc">阳光穿过薄窗帘，落在木桌上，桌边放着一只杯子和摊开的本子。</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1e5d5"/>
+      <stop offset="1" stop-color="#e3d1bd"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dbe7e4"/>
+      <stop offset="0.55" stop-color="#e9e8d8"/>
+      <stop offset="1" stop-color="#f5dfbd"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d2ab84"/>
+      <stop offset="1" stop-color="#9d7355"/>
+    </linearGradient>
+    <linearGradient id="curtain" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fffaf1" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#f8ecda" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#f5e7d3" stop-opacity="0.82"/>
+    </linearGradient>
+    <filter id="bokeh" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2" seed="5" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0" result="gray"/>
+      <feComponentTransfer in="gray" result="grain">
+        <feFuncA type="linear" slope="0.19"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#wall)"/>
+
+  <!-- 窗框与窗外 -->
+  <rect x="120" y="70" width="880" height="640" rx="10" fill="#c9ad8e"/>
+  <rect x="146" y="96" width="828" height="588" rx="4" fill="url(#glass)"/>
+  <g filter="url(#bokeh)">
+    <circle cx="376" cy="520" r="145" fill="#7d927b" opacity="0.6"/>
+    <circle cx="670" cy="468" r="180" fill="#93a48c" opacity="0.45"/>
+    <circle cx="826" cy="586" r="120" fill="#63786b" opacity="0.55"/>
+    <circle cx="580" cy="250" r="150" fill="#f7e1bb" opacity="0.6"/>
+  </g>
+  <g opacity="0.38" stroke="#6f7f70" stroke-width="7" fill="none" stroke-linecap="round">
+    <path d="M310 640 C 350 520 390 430 470 340"/>
+    <path d="M650 650 C 690 548 760 480 840 430"/>
+  </g>
+  <g fill="#76886f" opacity="0.55">
+    <ellipse cx="350" cy="470" rx="52" ry="20" transform="rotate(-38 350 470)"/>
+    <ellipse cx="430" cy="390" rx="48" ry="18" transform="rotate(-28 430 390)"/>
+    <ellipse cx="700" cy="510" rx="54" ry="21" transform="rotate(30 700 510)"/>
+    <ellipse cx="790" cy="450" rx="50" ry="19" transform="rotate(-18 790 450)"/>
+  </g>
+  <rect x="558" y="96" width="16" height="588" fill="#c9ad8e"/>
+  <rect x="146" y="376" width="828" height="14" fill="#c9ad8e"/>
+  <rect x="146" y="96" width="828" height="588" fill="none" stroke="#b08f70" stroke-width="7"/>
+  <rect x="120" y="702" width="880" height="28" rx="6" fill="#b59170"/>
+
+  <!-- 薄窗帘 -->
+  <path d="M164 88 L420 88 C 384 210 430 320 398 430 C 378 510 398 616 356 704 L164 704 Z" fill="url(#curtain)"/>
+  <g fill="none" stroke="#fffaf3" stroke-width="5" opacity="0.62">
+    <path d="M228 100 C 214 280 246 470 222 688"/>
+    <path d="M292 100 C 270 280 310 470 286 688"/>
+    <path d="M356 100 C 334 300 368 500 342 688"/>
+  </g>
+
+  <!-- 光束 -->
+  <g filter="url(#bokeh)" opacity="0.5">
+    <path d="M490 760 L920 760 L1230 1000 L660 1000 Z" fill="#ffe2b3"/>
+    <path d="M960 704 L1240 704 L1400 1000 L1180 1000 Z" fill="#ffe8c2" opacity="0.55"/>
+  </g>
+
+  <!-- 木桌 -->
+  <rect y="760" width="1600" height="240" fill="url(#wood)"/>
+  <rect y="760" width="1600" height="8" fill="#e2be99" opacity="0.6"/>
+
+  <!-- 桌面上的本子与杯子 -->
+  <g transform="translate(600 805)">
+    <ellipse cx="240" cy="128" rx="270" ry="30" fill="#6f4c37" opacity="0.18"/>
+    <path d="M20 70 L250 28 L490 76 L470 154 L224 164 L20 118 Z" fill="#f4ead9"/>
+    <path d="M250 28 L490 76 L470 154 L224 164 L238 100 Z" fill="#e7d9c4"/>
+    <path d="M238 96 L250 28 L224 164 Z" fill="#cdbb9f"/>
+    <g stroke="#b5a38c" stroke-width="3" stroke-linecap="round" opacity="0.55">
+      <path d="M78 76 L196 52"/>
+      <path d="M85 92 L200 69"/>
+      <path d="M92 108 L204 86"/>
+      <path d="M286 72 L434 98"/>
+      <path d="M283 88 L428 114"/>
+      <path d="M280 104 L416 129"/>
+    </g>
+    <g transform="translate(382 -58)">
+      <ellipse cx="44" cy="166" rx="74" ry="16" fill="#6f4c37" opacity="0.22"/>
+      <path d="M0 26 h90 v96 q0 34 -45 34 q-45 0 -45 -34 Z" fill="#dcc8b2"/>
+      <path d="M90 56 q54 4 50 40 q-4 32 -54 30" fill="none" stroke="#d2bca5" stroke-width="15"/>
+      <ellipse cx="45" cy="26" rx="45" ry="14" fill="#f5ead9"/>
+      <ellipse cx="45" cy="28" rx="34" ry="8" fill="#75523a"/>
+      <g fill="none" stroke="#fff7ea" stroke-width="6" stroke-linecap="round" opacity="0.58">
+        <path d="M30 4 C 12 -20 42 -30 28 -52"/>
+        <path d="M56 2 C 38 -22 72 -34 58 -58"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 窗边长出的绿意 -->
+  <g transform="translate(1030 622)">
+    <path d="M72 160 q26 -100 54 -150" fill="none" stroke="#5f7058" stroke-width="7" stroke-linecap="round"/>
+    <g fill="#74866a">
+      <ellipse cx="48" cy="82" rx="52" ry="19" transform="rotate(-42 48 82)"/>
+      <ellipse cx="152" cy="76" rx="58" ry="20" transform="rotate(26 152 76)"/>
+      <ellipse cx="110" cy="26" rx="52" ry="18" transform="rotate(-8 110 26)"/>
+    </g>
+    <g fill="#8b9a7e">
+      <ellipse cx="76" cy="122" rx="43" ry="16" transform="rotate(-30 76 122)"/>
+      <ellipse cx="144" cy="120" rx="45" ry="16" transform="rotate(32 144 120)"/>
+    </g>
+    <path d="M44 154 h92 l-16 82 q-4 18 -30 18 q-26 0 -30 -18 Z" fill="#c77d58"/>
+    <path d="M44 154 h92 l-8 40 h-76 Z" fill="#d18d68"/>
+  </g>
+
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.5" style="mix-blend-mode:multiply"/>
+</svg>

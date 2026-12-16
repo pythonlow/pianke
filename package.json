@@ -1,0 +1,15 @@
+{
+  "name": "pian-ke-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "片刻：一个用 Markdown 写作、部署在 GitHub Pages 的个人博客",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node serve.mjs",
+    "dev": "node serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="title desc">
+  <title id="title">树影与午睡的猫</title>
+  <desc id="desc">午后的白墙上落着轻轻晃动的树影，墙角一盆绿植，一只棕色的猫蜷在地板上打盹。</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf5ea"/>
+      <stop offset="1" stop-color="#eadbc6"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4d4bd"/>
+      <stop offset="1" stop-color="#cdb696"/>
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d18b65"/>
+      <stop offset="1" stop-color="#ae5d3c"/>
+    </linearGradient>
+    <linearGradient id="cat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6c5442"/>
+      <stop offset="1" stop-color="#44342a"/>
+    </linearGradient>
+    <g id="leaf">
+      <path d="M0 0 C 56 -78 156 -88 228 -22 C 150 42 54 44 0 0 Z"/>
+    </g>
+    <filter id="shadowBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="lightBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.84" numOctaves="2" seed="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0" result="gray"/>
+      <feComponentTransfer in="gray" result="grain">
+        <feFuncA type="linear" slope="0.19"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#wall)"/>
+
+  <g filter="url(#lightBlur)">
+    <path d="M110 0 L760 0 L600 650 L0 420 Z" fill="#f8e8ca" opacity="0.55"/>
+    <ellipse cx="1210" cy="854" rx="320" ry="58" fill="#f5dfbc" opacity="0.44"/>
+  </g>
+
+  <!-- 墙上的树影 -->
+  <g fill="#66745f" opacity="0.24" filter="url(#shadowBlur)">
+    <path d="M100 50 C 230 210 390 300 590 360 C 750 408 880 470 1000 560" fill="none" stroke="#66745f" stroke-width="12" stroke-linecap="round"/>
+    <path d="M370 256 C 330 350 290 420 250 496" fill="none" stroke="#66745f" stroke-width="8" stroke-linecap="round"/>
+    <use href="#leaf" transform="translate(260 136) rotate(18) scale(0.92)"/>
+    <use href="#leaf" transform="translate(488 244) rotate(34) scale(0.86)"/>
+    <use href="#leaf" transform="translate(690 358) rotate(18) scale(0.76)"/>
+    <use href="#leaf" transform="translate(878 478) rotate(34) scale(0.62)"/>
+    <use href="#leaf" transform="translate(286 388) rotate(116) scale(0.7)"/>
+    <use href="#leaf" transform="translate(194 262) rotate(-60) scale(0.6)"/>
+    <use href="#leaf" transform="translate(560 474) rotate(150) scale(0.6)"/>
+  </g>
+
+  <!-- 地板 -->
+  <rect y="846" width="1600" height="18" fill="#d2bea4" opacity="0.65"/>
+  <rect y="864" width="1600" height="136" fill="url(#floor)"/>
+  <g fill="none" stroke="#bda688" stroke-width="3" opacity="0.3">
+    <path d="M0 920 H1600"/>
+    <path d="M340 864 L250 1000"/>
+    <path d="M820 864 L780 1000"/>
+    <path d="M1230 864 L1290 1000"/>
+  </g>
+
+  <!-- 角落的绿植 -->
+  <g>
+    <ellipse cx="176" cy="986" rx="128" ry="18" fill="#77624b" opacity="0.22"/>
+    <g fill="none" stroke="#5d7058" stroke-width="8" stroke-linecap="round">
+      <path d="M166 786 C 166 700 150 626 132 558"/>
+      <path d="M178 786 C 210 692 258 618 304 566"/>
+      <path d="M174 770 C 130 712 84 670 48 646"/>
+    </g>
+    <g fill="#5f7359">
+      <use href="#leaf" transform="translate(132 552) rotate(-108) scale(0.58)"/>
+      <use href="#leaf" transform="translate(300 556) rotate(-42) scale(0.62)"/>
+      <use href="#leaf" transform="translate(44 638) rotate(-150) scale(0.55)"/>
+    </g>
+    <g fill="#7a8f6d">
+      <use href="#leaf" transform="translate(214 612) rotate(-82) scale(0.7)"/>
+      <use href="#leaf" transform="translate(258 714) rotate(-22) scale(0.62)"/>
+      <use href="#leaf" transform="translate(114 706) rotate(-128) scale(0.52)"/>
+    </g>
+    <path d="M94 766 H250 L228 946 Q222 972 174 972 Q126 972 120 946 Z" fill="url(#pot)"/>
+    <path d="M84 746 H260 L250 784 H96 Z" fill="#d89873"/>
+    <path d="M96 768 H132 L132 968 Q124 962 120 946 Z" fill="#ffffff" opacity="0.11"/>
+  </g>
+
+  <!-- 蜷着打盹的猫 -->
+  <g>
+    <ellipse cx="1200" cy="956" rx="204" ry="22" fill="#7d6852" opacity="0.24"/>
+    <ellipse cx="1228" cy="904" rx="152" ry="64" fill="url(#cat)"/>
+    <path d="M1326 944 C 1300 982 1192 992 1124 968" fill="none" stroke="url(#cat)" stroke-width="28" stroke-linecap="round"/>
+    <circle cx="1098" cy="916" r="56" fill="url(#cat)"/>
+    <path d="M1046 878 L1038 806 L1098 848 Z" fill="#584437"/>
+    <path d="M1150 878 L1158 806 L1100 848 Z" fill="#584437"/>
+    <path d="M1054 874 L1050 830 L1086 856 Z" fill="#9b7b63" opacity="0.45"/>
+    <path d="M1142 874 L1146 830 L1112 856 Z" fill="#9b7b63" opacity="0.45"/>
+    <g fill="none" stroke="#2f241d" stroke-width="5" stroke-linecap="round" opacity="0.7">
+      <path d="M1068 912 q 10 8 20 0"/>
+      <path d="M1110 914 q 10 8 20 0"/>
+      <path d="M1094 930 q 9 7 18 0"/>
+    </g>
+    <path d="M1200 896 Q 1268 918 1318 910" fill="none" stroke="#8a6e59" stroke-width="7" opacity="0.2" stroke-linecap="round"/>
+    <path d="M1136 950 q 26 -16 54 0" fill="none" stroke="#574334" stroke-width="20" stroke-linecap="round"/>
+  </g>
+
+  <g fill="#fff8e8" opacity="0.55">
+    <circle cx="706" cy="560" r="4"/>
+    <circle cx="842" cy="662" r="3"/>
+    <circle cx="590" cy="706" r="4"/>
+    <circle cx="1012" cy="520" r="3"/>
+  </g>
+
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.5" style="mix-blend-mode:multiply"/>
+</svg>
