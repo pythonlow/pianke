@@ -28,6 +28,6 @@ export default {
   },
 
   // 选填：填入后，页脚会自动出现对应链接
-  github: "", // 例如 "https://github.com/your-name"
+  github: "https://github.com/pythonlow",
   email: "" // 例如 "hello@example.com"
 };

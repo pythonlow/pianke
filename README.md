@@ -7,6 +7,11 @@
 - 推送到 GitHub 后，**GitHub Actions 自动构建并发布到 GitHub Pages**
 - 网址由 GitHub 免费提供：`https://你的用户名.github.io/`，或者 `https://你的用户名.github.io/仓库名/`
 
+> **当前线上地址：** <https://pythonlow.github.io/pianke/>  
+> **当前仓库：** <https://github.com/pythonlow/pianke>
+>
+> 本文下面的发布步骤是通用说明；这个项目已经完成发布。以后修改文章、图片或配置后，提交并推送到 `main`，GitHub Actions 会自动更新网站。
+
 当前主题是「清爽留白」：白色纸感背景、宋体大标题、大量留白，适合文字和摄影图片。站内已经准备好了首页、文章页、归档页、关于页、RSS、站点地图和 404 页面。
 
 ---
